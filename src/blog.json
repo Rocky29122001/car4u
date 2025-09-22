@@ -1,0 +1,41 @@
+[{
+        "id": 1,
+        "name": "Getting Started with Laravel",
+        "image": "images/laravel-intro.jpg",
+        "date": "2025-09-20",
+        "author": "John Doe",
+        "category": "Laravel"
+    },
+    {
+        "id": 2,
+        "name": "Mastering React Hooks",
+        "image": "images/react-hooks.jpg",
+        "date": "2025-09-18",
+        "author": "Jane Smith",
+        "category": "React"
+    },
+    {
+        "id": 3,
+        "name": "Top 10 PHP Tips for Developers",
+        "image": "images/php-tips.jpg",
+        "date": "2025-09-15",
+        "author": "Michael Lee",
+        "category": "PHP"
+    },
+    {
+        "id": 4,
+        "name": "Exploring Tailwind CSS in 2025",
+        "image": "images/tailwind.jpg",
+        "date": "2025-09-10",
+        "author": "Emily Davis",
+        "category": "CSS"
+    },
+    {
+        "id": 5,
+        "name": "Deploying Laravel Apps on VPS",
+        "image": "images/laravel-deploy.jpg",
+        "date": "2025-09-05",
+        "author": "Chris Johnson",
+        "category": "DevOps"
+    }
+]
